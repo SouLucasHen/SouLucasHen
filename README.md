@@ -1,5 +1,5 @@
 # 💬 Lucas Hen
-<a href="https://instagram.com/soulucashen/">Instagram</a> • <a href="https://discord.gg/VKkWDXSaHh">Discord</a> • <a href="mailto:soulucashen@icloud.com">E-mail</a> 
+<a href="https://discord.gg/VKkWDXSaHh">Discord</a> • <a href="mailto:soulucashen@icloud.com">E-mail</a> 
 
 -------
 
